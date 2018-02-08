@@ -3,7 +3,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | Offset | Size | Description |
 | ------------- | ------------- | ------------- |
 | 0x0000 | 0x0004 | Custom Villager Index (1 = 0xE0EC, 2 = 0xE0ED, ...) |
-| 0x0004 | 0x05CE  | Yaz0 Encoded Section of the file (contains villager Personal ID & Texture Data) |
+| 0x0004 | 0x05CE  | Yaz0 Encoded Section of the file (contains villager data & textures) |
 
 **Decoded File Structure:**
 
