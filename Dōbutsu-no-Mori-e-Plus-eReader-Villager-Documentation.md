@@ -1,0 +1,42 @@
+In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Reader cards. Sixty new villagers and eighteen new islanders added. They are only available through scanning the e-Reader cards. When they are loaded, the game adds their entire data to your save file in a Yaz0 encoded form, along with some extra texture data after. The file structure looks like this:
+
+| Offset | Size | Description |
+| ------------- | ------------- | ------------- |
+| 0x0000 | 0x0004 | Custom Villager Index (1 = 0xE0EC, 2 = 0xE0ED, ...) |
+| 0x0004 | 0x05CE  | Yaz0 Encoded Section of the file (contains villager Personal ID & Texture Data) |
+
+**Decoded File Structure:**
+
+| Offset | Size | Description |
+| ------------- | ------------- | ------------- |
+| 0x0000 | 0x0001 | Unknown |
+| 0x0001 | 0x0006 | Name |
+| 0x0007 | 0x0004 | Catchphrase |
+| 0x000B | 0x0001 | Unknown |
+| 0x000C | 0x0001 | Unknown |
+| 0x000D | 0x0001 | Unknown |
+| 0x000E | 0x0001 | Shirt Item Id Lower Byte |
+| 0x000F | 0x0001 | Unknown |
+| 0x0010 | 0x0001 | Unknown |
+| 0x0011 | 0x0001 | Unknown |
+| 0x0012 | 0x0001 | Unknown |
+| 0x0013 | 0x0002 | Unknown |
+| 0x0015 | 0x0002 | Unknown |
+| 0x0017 | 0x0001 | Unknown |
+| 0x0018 | 0x0001 | Unknown |
+| 0x0019 | 0x0002 | Unknown |
+| 0x001B | 0x0001 | Unknown |
+| 0x001C | 0x0001 | Unknown |
+| 0x001D | 0x0001 | Unknown |
+| 0x001E | 0x0001 | Unknown |
+| 0x001F | 0x0001 | Unknown |
+| 0x0020 | 0x0001 | Unknown |
+| 0x0021 | 0x0001 | Unknown |
+| 0x0022 | 0x0001 | Unknown |
+| 0x0023 | 0x0001 | Unknown |
+| 0x0024 | 0x0001 | Unknown |
+| 0x0025 | 0x0820 | Unknown Texture / Unused Data |
+| 0x0845 | 0x0020 | UShort Palette Array [0x10] |
+| 0x0865 | 0x1200 | Texture Data |
+
+Note: There are 19 slots for Yaz0 encoded custom villagers. Fifteen regular villagers, and one islander per player.
