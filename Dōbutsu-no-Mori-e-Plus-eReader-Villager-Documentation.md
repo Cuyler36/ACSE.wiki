@@ -37,6 +37,6 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0024 | 0x0001 | Unknown |
 | 0x0025 | 0x0820 | Unknown Texture / Unused Data |
 | 0x0845 | 0x0020 | UShort Palette Array [0x10] |
-| 0x0865 | 0x1200 | Texture Data |
+| 0x0865 | Varies | Texture Data |
 
 Note: There are 19 slots for Yaz0 encoded custom villagers. Fifteen regular villagers, and one islander per player.
