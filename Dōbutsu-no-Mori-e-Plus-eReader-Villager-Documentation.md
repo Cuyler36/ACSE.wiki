@@ -14,7 +14,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0007 | 0x0004 | Catchphrase |
 | 0x000B | 0x0001 | Model |
 | 0x000C | 0x0001 | Is Islander? |
-| 0x000D | 0x0001 | Looks (Unknown?) |
+| 0x000D | 0x0001 | Personality (Referred to as "Looks") |
 | 0x000E | 0x0001 | Shirt Item Id Lower Byte |
 | 0x000F | 0x0001 | Npc List Data |
 | 0x0010 | 0x0001 | Npc List Data |
