@@ -1,4 +1,4 @@
-In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Reader cards. Sixty new villagers and eighteen new islanders added. They are only available through scanning the e-Reader cards. When they are loaded, the game adds their entire data to your save file in a Yaz0 encoded form, along with some extra texture data after. The file structure looks like this:
+In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Reader cards. Sixty new villagers and eighteen new islanders added. They are only available through scanning the e-Reader cards. When they are loaded, the game adds their entire data to your save file as Yaz0 compressed data, along with padding. The file structure looks like this:
 
 | Offset | Size | Description |
 | ------------- | ------------- | ------------- |
