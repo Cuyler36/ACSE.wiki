@@ -9,7 +9,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 
 | Offset | Size | Description |
 | ------------- | ------------- | ------------- |
-| 0x0000 | 0x0001 | Unknown |
+| 0x0000 | 0x0001 | Card Number |
 | 0x0001 | 0x0006 | Name |
 | 0x0007 | 0x0004 | Catchphrase |
 | 0x000B | 0x0001 | Unknown |
