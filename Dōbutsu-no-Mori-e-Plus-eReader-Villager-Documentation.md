@@ -22,7 +22,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0012 | 0x0001 | Carpet Item Id Lower Byte |
 | 0x0013 | 0x0002 | Unknown |
 | 0x0015 | 0x0002 | Unknown |
-| 0x0017 | 0x0001 | Unknown |
+| 0x0017 | 0x0001 | Umbrella Item Id Lower Byte |
 | 0x0018 | 0x0001 | K.K. Song Item Id Lower Byte |
 | 0x0019 | 0x0002 | Unknown |
 | 0x001B | 0x0001 | Favorite Shirt Category |
