@@ -27,11 +27,11 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0019 | 0x0002 | Unknown (Something related to NPC model drawing? Loaded in mAN_set_draw_data but is never used) (Might be releated to event accessories) |
 | 0x001B | 0x0001 | Favorite Shirt Category |
 | 0x001C | 0x0001 | Hated Shirt Category |
-| 0x001D | 0x0001 | TribePoint (Function Unknown, Friends related?) |
-| 0x001E | 0x0001 | CharacterPoint (Function Unknown) |
-| 0x001F | 0x0001 | ConstellationPoint (Function Unknown, Birthday Month related? Maybe their sign?) |
-| 0x0020 | 0x0001 | PopularPoint (Function Unknown, maybe how likely they are to be talked about?) |
-| 0x0021 | 0x0001 | IntelligencePoint (Function Unknown, maybe how intelligent they are?) |
+| 0x001D | 0x0001 | Tribe (Either most or least liked villager type) |
+| 0x001E | 0x0001 | Character (Function Unknown) |
+| 0x001F | 0x0001 | Constellation (Zodiac sign) |
+| 0x0020 | 0x0001 | Popular (Function Unknown, maybe how likely they are to be talked about?) |
+| 0x0021 | 0x0001 | Intelligence (Function Unknown, maybe how intelligent they are?) |
 | 0x0022 | 0x0001 | Unknown |
 | 0x0023 | 0x0001 | Unknown |
 | 0x0024 | 0x0001 | Unknown |
