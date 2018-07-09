@@ -16,8 +16,8 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x000C | 0x0001 | Is Islander |
 | 0x000D | 0x0001 | Personality (Referred to as "Looks") |
 | 0x000E | 0x0001 | Shirt Item Id Lower Byte |
-| 0x000F | 0x0001 | Npc List Data |
-| 0x0010 | 0x0001 | Npc List Data |
+| 0x000F | 0x0001 | HouseType |
+| 0x0010 | 0x0001 | HousePalette |
 | 0x0011 | 0x0001 | Wallpaper Item Id Lower Byte |
 | 0x0012 | 0x0001 | Carpet Item Id Lower Byte |
 | 0x0013 | 0x0002 | HouseRoomInfoIndex |
@@ -27,11 +27,11 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0019 | 0x0002 | Unknown |
 | 0x001B | 0x0001 | Favorite Shirt Category |
 | 0x001C | 0x0001 | Hated Shirt Category |
-| 0x001D | 0x0001 | Unknown |
-| 0x001E | 0x0001 | Unknown |
-| 0x001F | 0x0001 | Unknown |
-| 0x0020 | 0x0001 | Unknown |
-| 0x0021 | 0x0001 | Unknown |
+| 0x001D | 0x0001 | TribePoint (Function Unknown, Friends related?) |
+| 0x001E | 0x0001 | CharacterPoint (Function Unknown) |
+| 0x001F | 0x0001 | ConstellationPoint (Function Unknown, Birthday Month related? Maybe their sign?) |
+| 0x0020 | 0x0001 | PopularPoint (Function Unknown, maybe how likely they are to be talked about?) |
+| 0x0021 | 0x0001 | IntelligencePoint (Function Unknown, maybe how intelligent they are?) |
 | 0x0022 | 0x0001 | Unknown |
 | 0x0023 | 0x0001 | Unknown |
 | 0x0024 | 0x0001 | Unknown |
