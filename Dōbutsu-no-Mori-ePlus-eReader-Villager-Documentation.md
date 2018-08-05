@@ -2,8 +2,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 
 | Offset | Size | Description |
 | ------------- | ------------- | ------------- |
-| 0x0000 | 0x0004 | Custom Villager Index (1 = 0xE0EC, 2 = 0xE0ED, ...) |
-| 0x0004 | Varies (Maximum of 0x73B) | Yaz0 Encoded Section of the file (contains villager data & textures) |
+| 0x0000 | Varies (Maximum of 0x73B) | Yaz0 Encoded Section of the file (contains villager data & textures) |
 
 **Decoded File Structure:**
 
@@ -39,4 +38,6 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0845 | 0x0020 | UShort Palette Array [0x10] |
 | 0x0865 | Varies | Texture Data |
 
-Note: There are 19 slots for Yaz0 encoded custom villagers. Fifteen regular villagers, and one islander per player.
+The four-byte value before the first compressed villager is a bitmap that tells the game if that specific villager has data. Bits 0 - 19 are used.
+
+Note: There are 19 slots for Yaz0 compressed custom villagers. Fifteen regular villagers, and one islander per player.
