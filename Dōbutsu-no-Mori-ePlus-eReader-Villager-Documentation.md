@@ -19,8 +19,8 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0010 | 0x0001 | HousePalette |
 | 0x0011 | 0x0001 | Wallpaper Item Id Lower Byte |
 | 0x0012 | 0x0001 | Carpet Item Id Lower Byte |
-| 0x0013 | 0x0002 | HouseRoomInfoIndex |
-| 0x0015 | 0x0002 | IslandRoomInfoIndex |
+| 0x0013 | 0x0002 | HouseRoomInfoBaseLayerIndex |
+| 0x0015 | 0x0002 | HouseRoomInfoSecondLayerIndex |
 | 0x0017 | 0x0001 | Umbrella Item Id Lower Byte |
 | 0x0018 | 0x0001 | K.K. Song Item Id Lower Byte |
 | 0x0019 | 0x0002 | Unknown (Something related to NPC model drawing? Loaded in mAN_set_draw_data but is never used) (Might be releated to event accessories) |
