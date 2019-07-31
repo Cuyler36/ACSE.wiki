@@ -34,9 +34,9 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0022 | 0x0001 | Unknown (Used for GBA Minigames) |
 | 0x0023 | 0x0001 | Unknown (Used for GBA Minigames) |
 | 0x0024 | 0x0001 | Unknown (Used for GBA Minigames) |
-| 0x0025 | 0x0800 | GBA NPC Texture |
-| 0x0825 | 0x0020 | GBA NPC Texture Palette Array [0x10] |
-| 0x0845 | 0x0020 | UShort Palette Array [0x10] |
+| 0x0025 | 0x0800 | GBA NPC Head Texture |
+| 0x0825 | 0x0020 | GBA NPC BGR5A1 Texture Palette Array [0x10] |
+| 0x0845 | 0x0020 | RGB5A3 Texture Palette Array [0x10] |
 | 0x0865 | Varies | Texture Data |
 
 The four-byte value before the first compressed villager is a bitmap that tells the game if that specific villager has data. Bits 0 - 19 are used.
