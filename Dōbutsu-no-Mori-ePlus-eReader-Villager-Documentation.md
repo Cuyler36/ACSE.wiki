@@ -12,7 +12,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0001 | 0x0006 | Name |
 | 0x0007 | 0x0004 | Catchphrase |
 | 0x000B | 0x0001 | Model |
-| 0x000C | 0x0001 | Is Islander |
+| 0x000C | 0x0001 | IsIslander |
 | 0x000D | 0x0001 | Personality (Referred to as "Looks") |
 | 0x000E | 0x0001 | Shirt Item Id Lower Byte |
 | 0x000F | 0x0001 | HouseType |
@@ -26,8 +26,8 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0019 | 0x0002 | chk_height (Unsure what this is used in, seems to be something related to the height of the npc?) |
 | 0x001B | 0x0001 | Favorite Shirt Category |
 | 0x001C | 0x0001 | Hated Shirt Category |
-| 0x001D | 0x0001 | Tribe (Used for GBA Minigames) |
-| 0x001E | 0x0001 | Character (Used for GBA Minigames) |
+| 0x001D | 0x0001 | Tribe (Species) (Used for GBA Minigames) |
+| 0x001E | 0x0001 | Character (Gender, upper nibble = male/female, lower nibble = personality) (Used for GBA Minigames) |
 | 0x001F | 0x0001 | Constellation (Used for GBA Minigames) |
 | 0x0020 | 0x0001 | Popular (Used for GBA Minigames) |
 | 0x0021 | 0x0001 | Intelligence (Used for GBA Minigames) |
