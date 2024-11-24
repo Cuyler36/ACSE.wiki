@@ -23,7 +23,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x0015 | 0x0002 | HouseRoomInfoSecondLayerIndex |
 | 0x0017 | 0x0001 | Umbrella Item Id Lower Byte |
 | 0x0018 | 0x0001 | K.K. Song Item Id Lower Byte |
-| 0x0019 | 0x0002 | chk_height (Unsure what this is used in, seems to be something related to the height of the npc?) |
+| 0x0019 | 0x0002 | Melody Sfx Id (Used for talk jingle sound) |
 | 0x001B | 0x0001 | Favorite Shirt Category |
 | 0x001C | 0x0001 | Hated Shirt Category |
 | 0x001D | 0x0001 | Tribe (Species) (Used for GBA Minigames) |
