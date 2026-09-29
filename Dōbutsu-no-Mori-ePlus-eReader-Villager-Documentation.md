@@ -31,7 +31,7 @@ In Dōbutsu no Mori e+, you are able to invite villagers to your town via e-Read
 | 0x001F | 0x0001 | Constellation (Used for GBA Minigames) |
 | 0x0020 | 0x0001 | Popular (Used for GBA Minigames) |
 | 0x0021 | 0x0001 | Intelligence (Used for GBA Minigames) |
-| 0x0022 | 0x0001 | Balance (Used for GBA Minigames) |
+| 0x0022 | 0x0001 | Stamina (Used for GBA Minigames) |
 | 0x0023 | 0x0001 | Speed (Used for GBA Minigames) |
 | 0x0024 | 0x0001 | Weight (Used for GBA Minigames) |
 | 0x0025 | 0x0800 | GBA NPC Head Texture |
